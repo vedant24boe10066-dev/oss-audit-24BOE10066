@@ -1,0 +1,21 @@
+============================================================
+  MY OPEN SOURCE MANIFESTO
+  Written by: vedantpatidar | Date: 31 March 2026
+============================================================
+
+Every day, I rely on VS Code — a piece of software that someone
+built, shared, and gave to the world without asking for anything
+in return. To me, freedom in software means Time: the right
+to understand the tools I use, to fix them when they break, and
+to share those fixes with others.
+
+One day, I want to build A machine learning model for medical application and release it as open source.
+Not because I have to, but because I understand now that software
+is not just code — it is knowledge. And knowledge grows when it
+is shared. Standing on the work of thousands of contributors who
+came before me, I choose to add my work to that foundation rather
+than lock it away.
+
+This is what open source means to me.
+
+============================================================
